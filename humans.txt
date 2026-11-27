@@ -18,6 +18,6 @@
 	From:		India
 
 /* SITE */
-	Last update:	2023-12-17
+	Last update:	2026-11-27
 	Doctype:	HTML5
 	Software:	vim, git, gpg, NixOS, jekyll, markdown
